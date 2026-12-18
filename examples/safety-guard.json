@@ -1,0 +1,14 @@
+{
+  "secret_patterns": [
+    "*.secret"
+  ],
+  "protected_patterns": [
+    "*/data/*"
+  ],
+  "deny_command_patterns": [
+    "drop\\s+database"
+  ],
+  "ask_command_patterns": [
+    "pip\\s+uninstall"
+  ]
+}

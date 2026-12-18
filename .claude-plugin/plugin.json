@@ -1,0 +1,11 @@
+{
+  "name": "safety-guard",
+  "version": "0.1.0",
+  "description": "Claude의 실수를 막는 PreToolUse 안전 장치: 위험 명령 차단, 비밀 파일 보호, 프로젝트 밖 수정 확인",
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "safety",
+    "windows"
+  ]
+}
